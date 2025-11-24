@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s1",
+    "name": "Nimbus Runner",
+    "price": 129.00,
+    "category": "running",
+    "image": "https://images.unsplash.com/photo-1585386959984-a415522becf6?auto=format&fit=crop&w=800&q=60",
+    "rating": 4.7,
+    "popular": 95
+  },
+  {
+    "id": "s2",
+    "name": "Everyday Classic",
+    "price": 89.00,
+    "category": "casual",
+    "image": "https://images.unsplash.com/photo-1528701800489-4760d1d0a3ec?auto=format&fit=crop&w=800&q=60",
+    "rating": 4.4,
+    "popular": 82
+  },
+  {
+    "id": "s3",
+    "name": "Trailblaze GTX",
+    "price": 149.00,
+    "category": "trail",
+    "image": "https://images.unsplash.com/photo-1528701800489-8ef0f8d73b1a?auto=format&fit=crop&w=800&q=60",
+    "rating": 4.8,
+    "popular": 88
+  },
+  {
+    "id": "s4",
+    "name": "City Slip-On",
+    "price": 69.00,
+    "category": "casual",
+    "image": "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?auto=format&fit=crop&w=800&q=60",
+    "rating": 4.2,
+    "popular": 70
+  },
+  {
+    "id": "s5",
+    "name": "Velocity Pro",
+    "price": 179.00,
+    "category": "performance",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=60",
+    "rating": 4.9,
+    "popular": 99
+  }
+]
